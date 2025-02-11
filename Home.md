@@ -1,6 +1,4 @@
-# BeybladerHelperAltStoreSource
-
-本頁面為 BeybladerHelper App 安裝指南
+# BeybladerHelper App 安裝指南
 
 ## android
 
