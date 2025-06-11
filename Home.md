@@ -1,15 +1,11 @@
-# BeybladerHelper App 安裝指南
+# BeybladerHelper ios 使用者使用 AltStore 安裝 .ipa 檔案指南
 
-## android
-
-android 使用者直接使用 [Beyblader Helper](https://play.google.com/store/apps/details?id=com.burnie.Fake&pcampaignid=web_share)
-
-## ios
+!由於 App Store 版本已發布，此文檔僅作為知識參考文件，所有文中提及之 .ipa 檔案連結皆已失效
 
 ios 使用者若會自行安裝 .ipa 檔案可直接使用 [BeybladerHelper.ipa](https://github.com/WCW0310/BeybladerHelperAltStoreSource/releases/download/v10/BeybladerHelper.ipa)
 其餘 ios 使用者建議使用 AltStore 進行安裝
 
-### 警告
+## 警告
 
 ios 使用者每週都需要更新 app，因此手邊沒有自己電腦的玩家或覺得這樣很麻煩的玩家請斟酌使用
 
